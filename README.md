@@ -4,6 +4,9 @@
 
 <br/>
 
+<a href="https://satyendra-portfolio-ten.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=071a14" alt="Portfolio" />
+</a>
 <a href="https://www.linkedin.com/in/Satyendra7312">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
@@ -19,7 +22,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Building+clean%2C+production-ready+software;Java+%26+Spring+Boot+backend+engineer;React+%2B+TypeScript+on+the+frontend;Always+shipping%2C+always+learning;&font=JetBrains+Mono&center=true&width=680&height=45&color=39FF88&vCenter=true&size=22&pause=1200" alt="Building clean production-ready software" />
+<img src="https://readme-typing-svg.demolab.com/?lines=Building+clean%2C+production-ready+software;Java+%26+Spring+Boot+backend+engineer;React+%2B+TypeScript+on+the+frontend;Open+Source+Contributor+(mui-x+%C2%B7+redocly-cli);&font=JetBrains+Mono&center=true&width=680&height=45&color=39FF88&vCenter=true&size=22&pause=1200" alt="Building clean production-ready software" />
 
 <br/>
 
@@ -40,17 +43,19 @@ Alongside my professional work, I continue developing my software engineering sk
 
 ```yaml
 education:   Computer Science graduate, 2024
-institute:    Technocrats Institute of Technology and Science, Bhopal
+institute:   Technocrats Institute of Technology and Science, Bhopal
 role:        Online Operations Associate
 company:     Go Fashion (India) Limited
 focus:       Operations · Reporting · Data Analysis · Automation
 tools:       Python · Power BI · Excel · Google Sheets · SAP · VBA · Apps Script · Microsoft databases
+open-source: mui/mui-x · Redocly/redocly-cli
 strengths:   Problem Solving · Process Improvement · Learning by Building
 location:    Kalyan, Maharashtra, India
 ```
 
 💼 Currently working with **Python, Power BI, Excel, Google Sheets, SAP, VBA, and Google Apps Script**<br/>
 📊 Turning operational data into useful reports, insights, and repeatable workflows<br/>
+🧩 Contributing to open source: **[mui/mui-x](https://github.com/mui/mui-x/pull/24498)** and **[Redocly/redocly-cli](https://github.com/Redocly/redocly-cli/pull/3667)**<br/>
 ⚙️ Interested in automation, process improvement, backend systems, and frontend development<br/>
 💬 Ask me about **data workflows, reporting automation, Java, or React/TypeScript**<br/>
 ⚡ Fun fact: I'd rather refactor once than patch it five times
@@ -81,6 +86,8 @@ location:    Kalyan, Maharashtra, India
 <tr>
 <td align="center"><strong>Backend & Databases</strong><br/><br/>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
@@ -114,6 +121,15 @@ location:    Kalyan, Maharashtra, India
 
 <br/>
 
+## 🌍 Open Source Contributions
+
+| Project | Contribution | Scope | PR |
+| --- | --- | --- | --- |
+| **mui/mui-x** | Fixed missing and mismatched chart `themeAugmentation` typings (`#24271`) | TypeScript · `@mui/x-charts`, `x-charts-pro`, `x-charts-premium` | [#24498](https://github.com/mui/mui-x/pull/24498) |
+| **Redocly/redocly-cli** | Emitted typed models for inline `allOf` / composed `$ref` schemas with cross-language name guards (`#3513`) | TypeScript · Python, Go, Java, PHP SDK generators | [#3667](https://github.com/Redocly/redocly-cli/pull/3667) |
+
+<br/>
+
 ## 🚀 Featured Projects
 
 <table>
@@ -133,7 +149,8 @@ AI-assisted career command center for discovering roles, tailoring applications,
 
 Interactive code visualization engine with step-by-step execution, live memory tracking, call-stack visualization, and algorithm animations.
 
-<a href="https://github.com/Satya522/CodeTrace"><img src="https://img.shields.io/badge/View%20repository-39FF88?style=for-the-badge&logo=github&logoColor=071a14" alt="View CodeTrace" /></a>
+<a href="https://github.com/Satya522/CodeTrace"><img src="https://img.shields.io/badge/Repository-39FF88?style=for-the-badge&logo=github&logoColor=071a14" alt="View CodeTrace" /></a>
+<a href="https://codetrace.dev"><img src="https://img.shields.io/badge/Live%20demo-00D9FF?style=for-the-badge&logo=vercel&logoColor=071a14" alt="Open CodeTrace live demo" /></a>
 
 </td>
 </tr>
@@ -166,7 +183,6 @@ Integrated developer learning platform with structured learning workflows and AI
 
 <div align="center">
 
-<a href="https://github.com/Satya522?tab=overview"><img src="https://img.shields.io/github/followers/Satya522?style=for-the-badge&label=Followers&color=39ff88&labelColor=071a14" alt="GitHub followers" /></a>
 <a href="https://github.com/Satya522/JOB-HUNTER/commits/main"><img src="https://img.shields.io/github/last-commit/Satya522/JOB-HUNTER?style=for-the-badge&label=Latest%20project%20update&color=2563EB&labelColor=071a14" alt="Latest JOB-HUNTER update" /></a>
 <a href="https://github.com/Satya522/CodeTrace"><img src="https://img.shields.io/github/languages/count/Satya522/CodeTrace?style=for-the-badge&label=CodeTrace%20languages&color=39ff88&labelColor=071a14" alt="CodeTrace language count" /></a>
 <a href="https://github.com/Satya522?tab=stars"><img src="https://img.shields.io/github/stars/Satya522?style=for-the-badge&label=Stars&color=2563EB&labelColor=071a14" alt="GitHub stars" /></a>
@@ -194,6 +210,7 @@ Integrated developer learning platform with structured learning workflows and AI
 
 ## 🤝 Let's Connect
 
+<a href="https://satyendra-portfolio-ten.vercel.app"><img src="https://img.shields.io/badge/-Portfolio-00D9FF?style=flat-square&logo=vercel&logoColor=071a14" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/Satyendra7312"><img src="https://img.shields.io/badge/-Satyendra7312-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://leetcode.com/Satya522"><img src="https://img.shields.io/badge/-Satya522-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="https://www.geeksforgeeks.org/user/satyendra7312/"><img src="https://img.shields.io/badge/-satyendra7312-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
