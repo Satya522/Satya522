@@ -106,8 +106,6 @@ I'm a **BE Computer Science graduate (2024 · 8.55 CGPA)** and **AWS Certified C
 
 <img src="https://streak-stats.demolab.com?user=Satya522&hide_border=true&border_radius=16&background=0b1220&ring=14b8a6&fire=a78bfa&currStreakLabel=5eead4&currStreakNum=f8fafc&sideNums=f8fafc&sideLabels=94a3b8&dates=64748b" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Satya522&bg_color=0b1220&color=5eead4&line=14b8a6&point=a78bfa&area=true&area_color=14b8a6&hide_border=true&radius=16" alt="GitHub contribution activity" width="100%" />
-
 </div>
 
 <br/>
@@ -122,10 +120,10 @@ Open to **Java Full-Stack**, **Backend (Spring Boot)**, and **Full-Stack SDE-1**
 
 <a href="https://sk7312.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sk7312.vercel.app-0b1220?style=for-the-badge&logo=vercel&logoColor=5eead4" alt="Portfolio" /></a>
 <a href="https://sk7312.vercel.app/Satyendra_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0b1220?style=for-the-badge&logo=adobeacrobatreader&logoColor=a78bfa" alt="Resume PDF" /></a>
-<a href="https://www.linkedin.com/in/satyendra7312"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-<a href="mailto:dev.sk7312@gmail.com"><img src="https://img.shields.io/badge/Email-dev.sk7312%40gmail.com-14b8a6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://leetcode.com/Satya522"><img src="https://img.shields.io/badge/LeetCode-Satya522-ffa116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-<a href="https://www.geeksforgeeks.org/user/satyendra7312/"><img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2f8d46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+<a href="https://www.linkedin.com/in/satyendra7312"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1220?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn" /></a>
+<a href="mailto:dev.sk7312@gmail.com"><img src="https://img.shields.io/badge/Email-dev.sk7312%40gmail.com-0b1220?style=for-the-badge&logo=gmail&logoColor=5eead4" alt="Email" /></a>
+<a href="https://leetcode.com/Satya522"><img src="https://img.shields.io/badge/LeetCode-Satya522-0b1220?style=for-the-badge&logo=leetcode&logoColor=ffa116" alt="LeetCode" /></a>
+<a href="https://www.geeksforgeeks.org/user/satyendra7312/"><img src="https://img.shields.io/badge/GeeksforGeeks-Profile-0b1220?style=for-the-badge&logo=geeksforgeeks&logoColor=2f8d46" alt="GeeksforGeeks" /></a>
 
 <br/><br/>
 
