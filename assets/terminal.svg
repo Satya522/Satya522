@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410">
+<defs><linearGradient id="tb" x1="0" x2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0c1a24"/></linearGradient>
+<linearGradient id="ed" x1="0" x2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+<style>.l0{opacity:0;animation:k0 16s infinite}@keyframes k0{0%,4%{opacity:0;transform:translateX(-10px)}7%{opacity:1;transform:translateX(0)}93%{opacity:1}97%,100%{opacity:0}}
+.l1{opacity:0;animation:k1 16s infinite}@keyframes k1{0%,23%{opacity:0;transform:translateX(-10px)}26%{opacity:1;transform:translateX(0)}93%{opacity:1}97%,100%{opacity:0}}
+.l2{opacity:0;animation:k2 16s infinite}@keyframes k2{0%,42%{opacity:0;transform:translateX(-10px)}45%{opacity:1;transform:translateX(0)}93%{opacity:1}97%,100%{opacity:0}}
+.l3{opacity:0;animation:k3 16s infinite}@keyframes k3{0%,61%{opacity:0;transform:translateX(-10px)}64%{opacity:1;transform:translateX(0)}93%{opacity:1}97%,100%{opacity:0}}
+.cu{opacity:0;animation:kc 16s infinite}@keyframes kc{0%,80%{opacity:0}83%{opacity:1}93%{opacity:1}97%,100%{opacity:0}}.b{animation:bk 1s steps(2,start) infinite}@keyframes bk{to{visibility:hidden}}</style>
+<rect x="1" y="1" width="898" height="408" rx="18" fill="url(#tb)" stroke="url(#ed)" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1 19a18 18 0 0 1 18-18h862a18 18 0 0 1 18 18v28H1z" fill="#0f172a"/>
+<circle cx="30" cy="26" r="6.5" fill="#f87171"/><circle cx="52" cy="26" r="6.5" fill="#fbbf24"/><circle cx="74" cy="26" r="6.5" fill="#34d399"/>
+<text x="450" y="31" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#64748b">satyendra@thane: ~/portfolio — sk7312.vercel.app</text>
+<g class="l0"><text x="36" y="114" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17"><tspan fill="#5eead4">❯</tspan><tspan fill="#a78bfa"> whoami</tspan></text>
+<text x="58" y="142" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#cbd5e1">Satyendra Kumar — Java Full-Stack &amp; AI Builder · BE CS 8.55 · AWS CCP</text></g>
+<g class="l1"><text x="36" y="182" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17"><tspan fill="#5eead4">❯</tspan><tspan fill="#a78bfa"> cat current.txt</tspan></text>
+<text x="58" y="210" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#cbd5e1">Go Fashion Ops (Python · SQL · Power BI · SAP) + Spring Boot / Next.js</text></g>
+<g class="l2"><text x="36" y="250" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17"><tspan fill="#5eead4">❯</tspan><tspan fill="#a78bfa"> ls projects/ open-source/</tspan></text>
+<text x="58" y="278" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#cbd5e1">JOB-HUNTER · CodeTrace · TypeForge · codeorbit | mui-x (merged) · redocly</text></g>
+<g class="l3"><text x="36" y="318" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17"><tspan fill="#5eead4">❯</tspan><tspan fill="#a78bfa"> echo $AVAILABILITY</tspan></text>
+<text x="58" y="346" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#cbd5e1">Open to Java Full-Stack, Backend &amp; SDE-1 roles · dev.sk7312@gmail.com</text></g>
+<g class="cu"><text x="36" y="386" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17"><tspan fill="#5eead4">❯</tspan></text><rect class="b" x="58" y="371" width="10" height="20" fill="#5eead4"/></g>
+</svg>

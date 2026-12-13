@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#050912"/><stop offset=".5" stop-color="#0a1f24"/><stop offset="1" stop-color="#150f2e"/></linearGradient>
+<linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#14b8a6" stop-opacity="0"/><stop offset=".5" stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="150" rx="26"/></clipPath></defs>
+<style>.sw{animation:sw 5s ease-in-out infinite}@keyframes sw{0%{transform:translateX(-700px)}100%{transform:translateX(1200px)}}
+.pu{animation:pu 3s ease-in-out infinite alternate}@keyframes pu{from{opacity:.65}to{opacity:1}}</style>
+<g clip-path="url(#c)"><rect width="1200" height="150" fill="url(#bg)"/>
+<rect class="sw" x="0" y="0" width="500" height="3" fill="url(#sw)"/>
+<g class="pu"><text x="600" y="72" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#e2e8f0">“Build things that work, then make them clean.”</text>
+<text x="600" y="106" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="4" fill="#5eead4">SK7312.VERCEL.APP  ·  DEV.SK7312@GMAIL.COM</text></g></g>
+<rect x=".5" y=".5" width="1199" height="149" rx="26" fill="none" stroke="#14b8a6" stroke-opacity=".28"/>
+</svg>

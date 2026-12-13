@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0a1620"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#14b8a6" stop-opacity="0"/><stop offset=".5" stop-color="#14b8a6"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></linearGradient>
+<radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#14b8a6" stop-opacity=".28"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect x="1" y="1" width="578" height="208" rx="20"/></clipPath></defs>
+<style>.s{animation:s 3.8s ease-in-out infinite}@keyframes s{0%{transform:translateX(-400px)}100%{transform:translateX(620px)}}
+.ar{animation:ar 1.8s ease-in-out infinite alternate}@keyframes ar{to{transform:translateX(5px)}}</style>
+<rect x="1" y="1" width="578" height="208" rx="20" fill="url(#bg)" stroke="#14b8a6" stroke-opacity=".35"/>
+<g clip-path="url(#c)"><rect width="580" height="210" fill="url(#gl)"/><rect class="s" x="0" y="1" width="360" height="3" fill="url(#ln)"/></g>
+<text x="36" y="48" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#14b8a6" letter-spacing="3">PROJECT / 01</text>
+<text x="36" y="82" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#f8fafc">JOB-HUNTER</text>
+<text x="36" y="106" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">AI career hub pairing Spring Boot REST APIs,</text><text x="36" y="128" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">PostgreSQL, Next.js &amp; Gemini workflows.</text>
+<rect x="36" y="158" width="198" height="30" rx="15" fill="#14b8a6" fill-opacity=".14" stroke="#14b8a6" stroke-opacity=".55"/>
+<circle cx="53" cy="173" r="4.5" fill="#14b8a6"/>
+<text x="65" y="178" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e2e8f0">Spring Boot · Next.js</text>
+<g class="ar"><text x="544" y="178" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#14b8a6" letter-spacing="2">VIEW  →</text></g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="30" viewBox="0 0 1200 30">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#14b8a6" stop-opacity="0"/><stop offset=".5" stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient></defs>
+<style>.d{animation:p 3s ease-in-out infinite alternate}@keyframes p{from{opacity:.35}to{opacity:1}}</style>
+<rect x="100" y="14" width="1000" height="2" fill="url(#g)" class="d"/>
+<g transform="translate(600,15) rotate(45)"><rect x="-5" y="-5" width="10" height="10" fill="#0b1220" stroke="#5eead4"/></g>
+</svg>
