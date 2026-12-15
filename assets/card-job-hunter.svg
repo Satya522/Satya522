@@ -9,7 +9,7 @@
 <g clip-path="url(#c)"><rect width="580" height="210" fill="url(#gl)"/><rect class="s" x="0" y="1" width="360" height="3" fill="url(#ln)"/></g>
 <text x="36" y="48" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#14b8a6" letter-spacing="3">PROJECT / 01</text>
 <text x="36" y="82" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#f8fafc">JOB-HUNTER</text>
-<text x="36" y="106" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">10 JWT REST/API endpoints across 5 JPA entities,</text><text x="36" y="128" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">PostgreSQL &amp; schema-safe Gemini career pipelines.</text>
+<text x="36" y="106" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">30 JWT REST &amp; API endpoints across 5 JPA entities,</text><text x="36" y="128" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">PostgreSQL &amp; schema-safe Gemini career pipelines.</text>
 <rect x="36" y="158" width="198" height="30" rx="15" fill="#14b8a6" fill-opacity=".14" stroke="#14b8a6" stroke-opacity=".55"/>
 <circle cx="53" cy="173" r="4.5" fill="#14b8a6"/>
 <text x="65" y="178" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e2e8f0">Spring Boot · Next.js</text>
