@@ -33,7 +33,7 @@
 
 <br/>
 
-I'm a **Java Full-Stack & AI Engineer** (BE CS `2024 · 8.55 CGPA`, **AWS Certified Cloud Practitioner**) based in **Thane, Maharashtra** and **Open to SDE-1 roles**. Currently an **Online Operations Associate** at **Go Fashion (India) Limited** (`09/2025 — Present`), automating recurring BI and dataset reconciliation with **Python & SQL**—while shipping production web systems in **Java (Spring Boot), Next.js, TypeScript, and PostgreSQL**.
+I'm a **Java Full-Stack Developer** (**Spring Boot · Next.js · PostgreSQL** · BE CS `2024 · 8.55 CGPA` · **AWS Certified**) based in **Thane, Maharashtra** and **Open to SDE-1 roles**. Currently an **Online Operations Associate · Go Fashion (India) Ltd · Sep 2025 – Present**, automating data workflows with **Python & SQL**—while shipping 4 flagship full-stack apps (+ 3 AI/MCP labs) and contributing to open source (`mui/mui-x#24498` merged).
 
 <table>
   <tr>
