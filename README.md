@@ -33,7 +33,7 @@
 
 <br/>
 
-I'm a **BE Computer Science graduate (2024 · 8.55 CGPA)** and **AWS Certified Cloud Practitioner** based in **Thane, Maharashtra**. Currently working at **Go Fashion (India) Limited** as an **Online Operations Associate** automating reporting & BI pipelines with **Python, SQL, Power BI, SAP, VBA & Apps Script**, while building full-stack products with **Java, Spring Boot, Next.js, TypeScript, and PostgreSQL**.
+I'm a **Java Full-Stack & AI Engineer** (BE CS `2024 · 8.55 CGPA`, **AWS Certified Cloud Practitioner**) based in **Thane, Maharashtra** and **Open to SDE-1 roles**. Currently an **Online Operations Associate** at **Go Fashion (India) Limited** (`09/2025 — Present`), automating recurring BI and dataset reconciliation with **Python & SQL**—while shipping production web systems in **Java (Spring Boot), Next.js, TypeScript, and PostgreSQL**.
 
 <table>
   <tr>
@@ -81,7 +81,7 @@ I'm a **BE Computer Science graduate (2024 · 8.55 CGPA)** and **AWS Certified C
 | **mui/mui-x** | Fixed missing and mismatched chart `themeAugmentation` typings (`#24271`) | TypeScript · `@mui/x-charts` | [`#24498 · Merged`](https://github.com/mui/mui-x/pull/24498) |
 | **Redocly/redocly-cli** | Emitted typed models for inline `allOf` / composed `$ref` schemas with cross-language guards (`#3513`) | TypeScript · SDK generators | [`#3667`](https://github.com/Redocly/redocly-cli/pull/3667) |
 
-<sub>Also active across `excalidraw/excalidraw`, `radix-ui/primitives`, `TanStack/query`, `TanStack/table`, and `shadcn-ui/ui`.</sub>
+<sub>Also active across `excalidraw/excalidraw`, `radix-ui/primitives`, `TanStack/query`, `TanStack/table`, and `shadcn-ui/ui` (6 active PRs).</sub>
 
 <br/>
 
@@ -114,7 +114,7 @@ I'm a **BE Computer Science graduate (2024 · 8.55 CGPA)** and **AWS Certified C
 
 ## 🤝 Connect
 
-Open to **Java Full-Stack**, **Backend (Spring Boot)**, and **Full-Stack SDE-1** roles across Mumbai, Thane, Pune, Bengaluru & Remote.
+Open to **Java Full-Stack**, **Backend (Spring Boot)**, and **Full-Stack SDE-1** roles across Mumbai, Thane, Pune, Bengaluru & Remote (`Immediate / 15-Day Notice`).
 
 <div align="center">
 

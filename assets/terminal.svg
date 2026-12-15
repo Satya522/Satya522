@@ -11,7 +11,7 @@
 <circle cx="30" cy="26" r="6.5" fill="#f87171"/><circle cx="52" cy="26" r="6.5" fill="#fbbf24"/><circle cx="74" cy="26" r="6.5" fill="#34d399"/>
 <text x="450" y="31" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#64748b">satyendra@thane: ~/portfolio — sk7312.vercel.app</text>
 <g class="l0"><text x="36" y="114" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17"><tspan fill="#5eead4">❯</tspan><tspan fill="#a78bfa"> whoami</tspan></text>
-<text x="58" y="142" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#cbd5e1">Satyendra Kumar — Java Full-Stack &amp; AI Builder · BE CS 8.55 · AWS CCP</text></g>
+<text x="58" y="142" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#cbd5e1">Satyendra Kumar — Java Full-Stack &amp; AI Engineer · BE CS 8.55 · AWS CCP</text></g>
 <g class="l1"><text x="36" y="182" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17"><tspan fill="#5eead4">❯</tspan><tspan fill="#a78bfa"> cat current.txt</tspan></text>
 <text x="58" y="210" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#cbd5e1">Go Fashion Ops (Python · SQL · Power BI · SAP) + Spring Boot / Next.js</text></g>
 <g class="l2"><text x="36" y="250" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17"><tspan fill="#5eead4">❯</tspan><tspan fill="#a78bfa"> ls projects/ open-source/</tspan></text>
